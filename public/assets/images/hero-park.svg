@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Ruang Terbuka Hijau">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#E8F5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#sky)"/>
+  <circle cx="670" cy="90" r="42" fill="#FEF3C7" opacity="0.85"/>
+  <path d="M0 320 Q 190 250, 410 300 T 800 280 L 800 480 L 0 480 Z" fill="#52A675"/>
+  <path d="M0 365 Q 240 315, 490 355 T 800 340 L 800 480 L 0 480 Z" fill="#2E7D32"/>
+  <path d="M220 480 Q 340 400, 440 375 T 610 365 L 650 372 Q 490 405, 360 480 Z" fill="#E2E8E2"/>
+  <g fill="#1B4332">
+    <circle cx="140" cy="275" r="52"/><circle cx="180" cy="285" r="38"/><rect x="135" y="315" width="12" height="58" fill="#5C4033"/>
+    <circle cx="600" cy="260" r="58"/><circle cx="645" cy="278" r="42"/><rect x="595" y="308" width="13" height="62" fill="#5C4033"/>
+    <circle cx="315" cy="295" r="36"/><rect x="311" y="324" width="9" height="42" fill="#5C4033"/>
+  </g>
+  <g fill="#9CF2BB">
+    <circle cx="148" cy="264" r="34" opacity="0.55"/>
+    <circle cx="608" cy="248" r="38" opacity="0.55"/>
+  </g>
+  <rect x="440" y="388" width="68" height="10" rx="3" fill="#64748B"/>
+  <rect x="448" y="398" width="7" height="16" fill="#475569"/>
+  <rect x="493" y="398" width="7" height="16" fill="#475569"/>
+  <rect x="24" y="24" width="260" height="54" rx="10" fill="#FFFFFF" opacity="0.92"/>
+  <text x="40" y="47" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="700" fill="#1B4332">Ruang Terbuka Hijau</text>
+  <text x="40" y="67" font-family="Inter, sans-serif" font-size="12" fill="#64748B">Bandar Lampung — Ilustrasi Taman Kota</text>
+</svg>
